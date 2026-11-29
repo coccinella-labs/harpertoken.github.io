@@ -1,8 +1,22 @@
 {"repos": [
   {
-    "name": "diff",
-    "html_url": "https://github.com/coccinella-labs/diff",
-    "language": "TypeScript",
+    "name": "harper",
+    "html_url": "https://github.com/coccinella-labs/harper",
+    "language": "Rust",
+    "stargazers_count": 1,
+    "forks_count": 1
+  },
+  {
+    "name": "bot",
+    "html_url": "https://github.com/coccinella-labs/bot",
+    "language": "Python",
+    "stargazers_count": 0,
+    "forks_count": 0
+  },
+  {
+    "name": ".github",
+    "html_url": "https://github.com/coccinella-labs/.github",
+    "language": "Python",
     "stargazers_count": 0,
     "forks_count": 0
   },
@@ -14,9 +28,9 @@
     "forks_count": 0
   },
   {
-    "name": ".github",
-    "html_url": "https://github.com/coccinella-labs/.github",
-    "language": "Python",
+    "name": "diff",
+    "html_url": "https://github.com/coccinella-labs/diff",
+    "language": "TypeScript",
     "stargazers_count": 0,
     "forks_count": 0
   },
@@ -35,25 +49,11 @@
     "forks_count": 0
   },
   {
-    "name": "bot",
-    "html_url": "https://github.com/coccinella-labs/bot",
-    "language": "Python",
-    "stargazers_count": 0,
-    "forks_count": 0
-  },
-  {
     "name": "mole",
     "html_url": "https://github.com/coccinella-labs/mole",
     "language": "Python",
     "stargazers_count": 0,
     "forks_count": 0
-  },
-  {
-    "name": "harper",
-    "html_url": "https://github.com/coccinella-labs/harper",
-    "language": "Rust",
-    "stargazers_count": 1,
-    "forks_count": 1
   },
   {
     "name": "clipb",
@@ -146,6 +146,24 @@
   "total_count": 160,
   "items": [
     {
+      "repo": "harper",
+      "number": 955,
+      "title": "[chore] update rust lockfiles",
+      "html_url": "https://github.com/coccinella-labs/harper/pull/955",
+      "updated_at": "2026-11-29T05:32:00Z",
+      "user": "coccinella-labs-harper[bot]",
+      "comments": 2
+    },
+    {
+      "repo": "organictyping",
+      "number": 103,
+      "title": "chore: bump version to 0.1.8",
+      "html_url": "https://github.com/coccinella-labs/organictyping/pull/103",
+      "updated_at": "2026-11-29T04:52:52Z",
+      "user": "github-actions[bot]",
+      "comments": 1
+    },
+    {
       "repo": "agentware",
       "number": 282,
       "title": "Daily maintenance report 2026-11-11",
@@ -216,29 +234,20 @@
       "updated_at": "2026-11-23T20:46:21Z",
       "user": "github-actions[bot]",
       "comments": 0
-    },
-    {
-      "repo": "vesper",
-      "number": 188,
-      "title": "ci(deps): bump the github-actions group across 1 directory with 3 updates",
-      "html_url": "https://github.com/coccinella-labs/vesper/pull/188",
-      "updated_at": "2026-11-23T10:11:56Z",
-      "user": "dependabot[bot]",
-      "comments": 1
-    },
-    {
-      "repo": "benchmark",
-      "number": 138,
-      "title": "deps(deps): bump torch from 2.9.0 to 2.14.1 in the pytorch group across 1 directory",
-      "html_url": "https://github.com/coccinella-labs/benchmark/pull/138",
-      "updated_at": "2026-11-23T09:10:04Z",
-      "user": "dependabot[bot]",
-      "comments": 0
     }
   ]
 }, "open_issues": {
   "total_count": 133,
   "items": [
+    {
+      "repo": "harper",
+      "number": 943,
+      "title": "[chore] Enable merge queue and consolidate workflow docs",
+      "html_url": "https://github.com/coccinella-labs/harper/issues/943",
+      "updated_at": "2026-11-29T05:02:44Z",
+      "user": "bniladridas",
+      "comments": 5
+    },
     {
       "repo": "harper",
       "number": 947,
@@ -317,15 +326,6 @@
       "title": "Fail the build when XNU compilation fails instead of publishing a mock kernel",
       "html_url": "https://github.com/coccinella-labs/xnubuild/issues/3",
       "updated_at": "2026-11-15T05:06:48Z",
-      "user": "bniladridas",
-      "comments": 0
-    },
-    {
-      "repo": "dotenv-keep",
-      "number": 1,
-      "title": "Avoid counting environment variable mentions in comments as code references",
-      "html_url": "https://github.com/coccinella-labs/dotenv-keep/issues/1",
-      "updated_at": "2026-11-15T05:04:53Z",
       "user": "bniladridas",
       "comments": 0
     }
