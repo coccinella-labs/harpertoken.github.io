@@ -1,5 +1,33 @@
 {"repos": [
   {
+    "name": "agentware",
+    "html_url": "https://github.com/coccinella-labs/agentware",
+    "language": "C++",
+    "stargazers_count": 0,
+    "forks_count": 0
+  },
+  {
+    "name": ".github",
+    "html_url": "https://github.com/coccinella-labs/.github",
+    "language": "Python",
+    "stargazers_count": 0,
+    "forks_count": 0
+  },
+  {
+    "name": "diff-mac",
+    "html_url": "https://github.com/coccinella-labs/diff-mac",
+    "language": "Swift",
+    "stargazers_count": 0,
+    "forks_count": 0
+  },
+  {
+    "name": "harpertoken.github.io",
+    "html_url": "https://github.com/coccinella-labs/harpertoken.github.io",
+    "language": "JavaScript",
+    "stargazers_count": 0,
+    "forks_count": 0
+  },
+  {
     "name": "bot",
     "html_url": "https://github.com/coccinella-labs/bot",
     "language": "Python",
@@ -21,37 +49,9 @@
     "forks_count": 0
   },
   {
-    "name": ".github",
-    "html_url": "https://github.com/coccinella-labs/.github",
-    "language": "Python",
-    "stargazers_count": 0,
-    "forks_count": 0
-  },
-  {
-    "name": "harpertoken.github.io",
-    "html_url": "https://github.com/coccinella-labs/harpertoken.github.io",
-    "language": "JavaScript",
-    "stargazers_count": 0,
-    "forks_count": 0
-  },
-  {
     "name": "vesper",
     "html_url": "https://github.com/coccinella-labs/vesper",
     "language": "Python",
-    "stargazers_count": 0,
-    "forks_count": 0
-  },
-  {
-    "name": "agentware",
-    "html_url": "https://github.com/coccinella-labs/agentware",
-    "language": "C++",
-    "stargazers_count": 0,
-    "forks_count": 0
-  },
-  {
-    "name": "diff-mac",
-    "html_url": "https://github.com/coccinella-labs/diff-mac",
-    "language": "Swift",
     "stargazers_count": 0,
     "forks_count": 0
   },
@@ -150,9 +150,36 @@
       "number": 977,
       "title": "[deps] bump the cargo-minor-patch group across 1 directory with 11 updates",
       "html_url": "https://github.com/coccinella-labs/harper/pull/977",
-      "updated_at": "2026-12-01T06:06:46Z",
+      "updated_at": "2026-12-02T05:56:24Z",
       "user": "dependabot[bot]",
       "comments": 0
+    },
+    {
+      "repo": "agentware",
+      "number": 282,
+      "title": "Daily maintenance report 2026-11-11",
+      "html_url": "https://github.com/coccinella-labs/agentware/pull/282",
+      "updated_at": "2026-12-02T01:43:45Z",
+      "user": "github-actions[bot]",
+      "comments": 1
+    },
+    {
+      "repo": "vesper",
+      "number": 194,
+      "title": "deps-dev(deps-dev): bump webmock from 3.26.2 to 3.34.0",
+      "html_url": "https://github.com/coccinella-labs/vesper/pull/194",
+      "updated_at": "2026-12-01T20:25:26Z",
+      "user": "dependabot[bot]",
+      "comments": 1
+    },
+    {
+      "repo": "vesper",
+      "number": 195,
+      "title": "deps-dev(deps-dev): bump github-markup from 6.0.0 to 6.1.1",
+      "html_url": "https://github.com/coccinella-labs/vesper/pull/195",
+      "updated_at": "2026-12-01T20:25:24Z",
+      "user": "dependabot[bot]",
+      "comments": 1
     },
     {
       "repo": "vesper",
@@ -162,15 +189,6 @@
       "updated_at": "2026-11-30T21:59:37Z",
       "user": "github-actions[bot]",
       "comments": 0
-    },
-    {
-      "repo": "agentware",
-      "number": 282,
-      "title": "Daily maintenance report 2026-11-11",
-      "html_url": "https://github.com/coccinella-labs/agentware/pull/282",
-      "updated_at": "2026-11-30T18:47:45Z",
-      "user": "github-actions[bot]",
-      "comments": 1
     },
     {
       "repo": "vesper",
@@ -216,24 +234,6 @@
       "updated_at": "2026-11-30T09:09:28Z",
       "user": "dependabot[bot]",
       "comments": 1
-    },
-    {
-      "repo": "vesper",
-      "number": 187,
-      "title": "deps-dev(deps-dev): bump the development-dependencies group across 1 directory with 2 updates",
-      "html_url": "https://github.com/coccinella-labs/vesper/pull/187",
-      "updated_at": "2026-11-30T09:08:26Z",
-      "user": "dependabot[bot]",
-      "comments": 1
-    },
-    {
-      "repo": "vesper",
-      "number": 193,
-      "title": "deps(deps): bump the production-dependencies group across 1 directory with 2 updates",
-      "html_url": "https://github.com/coccinella-labs/vesper/pull/193",
-      "updated_at": "2026-11-30T09:08:19Z",
-      "user": "dependabot[bot]",
-      "comments": 0
     }
   ]
 }, "open_issues": {
