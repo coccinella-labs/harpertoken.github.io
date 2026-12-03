@@ -1,5 +1,33 @@
 {"repos": [
   {
+    "name": "vesper",
+    "html_url": "https://github.com/coccinella-labs/vesper",
+    "language": "Python",
+    "stargazers_count": 0,
+    "forks_count": 0
+  },
+  {
+    "name": "clipb",
+    "html_url": "https://github.com/coccinella-labs/clipb",
+    "language": "Rust",
+    "stargazers_count": 0,
+    "forks_count": 0
+  },
+  {
+    "name": "release-notes",
+    "html_url": "https://github.com/coccinella-labs/release-notes",
+    "language": "TypeScript",
+    "stargazers_count": 0,
+    "forks_count": 0
+  },
+  {
+    "name": "craft",
+    "html_url": "https://github.com/coccinella-labs/craft",
+    "language": "Rust",
+    "stargazers_count": 0,
+    "forks_count": 0
+  },
+  {
     "name": "agentware",
     "html_url": "https://github.com/coccinella-labs/agentware",
     "language": "C++",
@@ -7,9 +35,9 @@
     "forks_count": 0
   },
   {
-    "name": ".github",
-    "html_url": "https://github.com/coccinella-labs/.github",
-    "language": "Python",
+    "name": "gh-tag",
+    "html_url": "https://github.com/coccinella-labs/gh-tag",
+    "language": "TypeScript",
     "stargazers_count": 0,
     "forks_count": 0
   },
@@ -17,13 +45,6 @@
     "name": "diff-mac",
     "html_url": "https://github.com/coccinella-labs/diff-mac",
     "language": "Swift",
-    "stargazers_count": 0,
-    "forks_count": 0
-  },
-  {
-    "name": "harpertoken.github.io",
-    "html_url": "https://github.com/coccinella-labs/harpertoken.github.io",
-    "language": "JavaScript",
     "stargazers_count": 0,
     "forks_count": 0
   },
@@ -42,6 +63,13 @@
     "forks_count": 1
   },
   {
+    "name": ".github",
+    "html_url": "https://github.com/coccinella-labs/.github",
+    "language": "Python",
+    "stargazers_count": 0,
+    "forks_count": 0
+  },
+  {
     "name": "diff",
     "html_url": "https://github.com/coccinella-labs/diff",
     "language": "TypeScript",
@@ -49,9 +77,9 @@
     "forks_count": 0
   },
   {
-    "name": "vesper",
-    "html_url": "https://github.com/coccinella-labs/vesper",
-    "language": "Python",
+    "name": "harpertoken.github.io",
+    "html_url": "https://github.com/coccinella-labs/harpertoken.github.io",
+    "language": "JavaScript",
     "stargazers_count": 0,
     "forks_count": 0
   },
@@ -66,20 +94,6 @@
     "name": "mole",
     "html_url": "https://github.com/coccinella-labs/mole",
     "language": "Python",
-    "stargazers_count": 0,
-    "forks_count": 0
-  },
-  {
-    "name": "clipb",
-    "html_url": "https://github.com/coccinella-labs/clipb",
-    "language": "Rust",
-    "stargazers_count": 0,
-    "forks_count": 0
-  },
-  {
-    "name": "craft",
-    "html_url": "https://github.com/coccinella-labs/craft",
-    "language": "Rust",
     "stargazers_count": 0,
     "forks_count": 0
   },
@@ -124,33 +138,37 @@
     "language": "TypeScript",
     "stargazers_count": 0,
     "forks_count": 0
-  },
-  {
-    "name": "release-notes",
-    "html_url": "https://github.com/coccinella-labs/release-notes",
-    "language": "TypeScript",
-    "stargazers_count": 0,
-    "forks_count": 0
-  },
-  {
-    "name": "ellis",
-    "html_url": "https://github.com/coccinella-labs/ellis",
-    "language": "TypeScript",
-    "stargazers_count": 0,
-    "forks_count": 0
   }
 ], "latest_release": {
   "tag_name": "harper-0.24.1",
   "html_url": "https://github.com/coccinella-labs/harper/releases/tag/harper-0.24.1"
 }, "open_prs": {
-  "total_count": 160,
+  "total_count": 159,
   "items": [
     {
-      "repo": "harper",
-      "number": 977,
-      "title": "[deps] bump the cargo-minor-patch group across 1 directory with 11 updates",
-      "html_url": "https://github.com/coccinella-labs/harper/pull/977",
-      "updated_at": "2026-12-02T05:56:24Z",
+      "repo": "vesper",
+      "number": 198,
+      "title": "deps-dev(deps-dev): bump addressable from 2.9.0 to 2.10.0",
+      "html_url": "https://github.com/coccinella-labs/vesper/pull/198",
+      "updated_at": "2026-12-03T15:22:12Z",
+      "user": "dependabot[bot]",
+      "comments": 0
+    },
+    {
+      "repo": "clipb",
+      "number": 4,
+      "title": "build(deps): bump clap from 4.6.6 to 4.6.10",
+      "html_url": "https://github.com/coccinella-labs/clipb/pull/4",
+      "updated_at": "2026-12-03T13:34:19Z",
+      "user": "dependabot[bot]",
+      "comments": 0
+    },
+    {
+      "repo": "release-notes",
+      "number": 14,
+      "title": "build(deps-dev): bump @types/node from 22.20.1 to 26.6.11",
+      "html_url": "https://github.com/coccinella-labs/release-notes/pull/14",
+      "updated_at": "2026-12-03T11:13:36Z",
       "user": "dependabot[bot]",
       "comments": 0
     },
@@ -159,9 +177,27 @@
       "number": 282,
       "title": "Daily maintenance report 2026-11-11",
       "html_url": "https://github.com/coccinella-labs/agentware/pull/282",
-      "updated_at": "2026-12-02T01:43:45Z",
+      "updated_at": "2026-12-03T06:41:13Z",
       "user": "github-actions[bot]",
       "comments": 1
+    },
+    {
+      "repo": "harper",
+      "number": 977,
+      "title": "[deps] bump the cargo-minor-patch group across 1 directory with 11 updates",
+      "html_url": "https://github.com/coccinella-labs/harper/pull/977",
+      "updated_at": "2026-12-03T05:56:26Z",
+      "user": "dependabot[bot]",
+      "comments": 0
+    },
+    {
+      "repo": "gh-tag",
+      "number": 13,
+      "title": "build(deps-dev): bump @types/node from 22.20.1 to 26.6.11",
+      "html_url": "https://github.com/coccinella-labs/gh-tag/pull/13",
+      "updated_at": "2026-12-03T04:21:16Z",
+      "user": "dependabot[bot]",
+      "comments": 0
     },
     {
       "repo": "vesper",
@@ -196,42 +232,6 @@
       "title": "ci(deps): bump the github-actions group across 1 directory with 3 updates",
       "html_url": "https://github.com/coccinella-labs/vesper/pull/188",
       "updated_at": "2026-11-30T10:05:17Z",
-      "user": "dependabot[bot]",
-      "comments": 1
-    },
-    {
-      "repo": "benchmark",
-      "number": 138,
-      "title": "deps(deps): bump torch from 2.9.0 to 2.14.1 in the pytorch group across 1 directory",
-      "html_url": "https://github.com/coccinella-labs/benchmark/pull/138",
-      "updated_at": "2026-11-30T09:09:33Z",
-      "user": "dependabot[bot]",
-      "comments": 0
-    },
-    {
-      "repo": "benchmark",
-      "number": 121,
-      "title": "deps(deps): bump the data group across 1 directory with 2 updates",
-      "html_url": "https://github.com/coccinella-labs/benchmark/pull/121",
-      "updated_at": "2026-11-30T09:09:34Z",
-      "user": "dependabot[bot]",
-      "comments": 1
-    },
-    {
-      "repo": "benchmark",
-      "number": 122,
-      "title": "deps(deps): bump the transformers group across 1 directory with 3 updates",
-      "html_url": "https://github.com/coccinella-labs/benchmark/pull/122",
-      "updated_at": "2026-11-30T09:09:47Z",
-      "user": "dependabot[bot]",
-      "comments": 0
-    },
-    {
-      "repo": "benchmark",
-      "number": 103,
-      "title": "deps(deps): bump the audio group across 1 directory with 2 updates",
-      "html_url": "https://github.com/coccinella-labs/benchmark/pull/103",
-      "updated_at": "2026-11-30T09:09:28Z",
       "user": "dependabot[bot]",
       "comments": 1
     }
