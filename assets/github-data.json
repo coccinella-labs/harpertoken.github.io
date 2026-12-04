@@ -1,5 +1,47 @@
 {"repos": [
   {
+    "name": "diff-mac",
+    "html_url": "https://github.com/coccinella-labs/diff-mac",
+    "language": "Swift",
+    "stargazers_count": 0,
+    "forks_count": 0
+  },
+  {
+    "name": "bot",
+    "html_url": "https://github.com/coccinella-labs/bot",
+    "language": "Python",
+    "stargazers_count": 0,
+    "forks_count": 0
+  },
+  {
+    "name": "harper",
+    "html_url": "https://github.com/coccinella-labs/harper",
+    "language": "Rust",
+    "stargazers_count": 1,
+    "forks_count": 1
+  },
+  {
+    "name": "diff",
+    "html_url": "https://github.com/coccinella-labs/diff",
+    "language": "TypeScript",
+    "stargazers_count": 0,
+    "forks_count": 0
+  },
+  {
+    "name": ".github",
+    "html_url": "https://github.com/coccinella-labs/.github",
+    "language": "Python",
+    "stargazers_count": 0,
+    "forks_count": 0
+  },
+  {
+    "name": "harpertoken.github.io",
+    "html_url": "https://github.com/coccinella-labs/harpertoken.github.io",
+    "language": "JavaScript",
+    "stargazers_count": 0,
+    "forks_count": 0
+  },
+  {
     "name": "vesper",
     "html_url": "https://github.com/coccinella-labs/vesper",
     "language": "Python",
@@ -38,48 +80,6 @@
     "name": "gh-tag",
     "html_url": "https://github.com/coccinella-labs/gh-tag",
     "language": "TypeScript",
-    "stargazers_count": 0,
-    "forks_count": 0
-  },
-  {
-    "name": "diff-mac",
-    "html_url": "https://github.com/coccinella-labs/diff-mac",
-    "language": "Swift",
-    "stargazers_count": 0,
-    "forks_count": 0
-  },
-  {
-    "name": "bot",
-    "html_url": "https://github.com/coccinella-labs/bot",
-    "language": "Python",
-    "stargazers_count": 0,
-    "forks_count": 0
-  },
-  {
-    "name": "harper",
-    "html_url": "https://github.com/coccinella-labs/harper",
-    "language": "Rust",
-    "stargazers_count": 1,
-    "forks_count": 1
-  },
-  {
-    "name": ".github",
-    "html_url": "https://github.com/coccinella-labs/.github",
-    "language": "Python",
-    "stargazers_count": 0,
-    "forks_count": 0
-  },
-  {
-    "name": "diff",
-    "html_url": "https://github.com/coccinella-labs/diff",
-    "language": "TypeScript",
-    "stargazers_count": 0,
-    "forks_count": 0
-  },
-  {
-    "name": "harpertoken.github.io",
-    "html_url": "https://github.com/coccinella-labs/harpertoken.github.io",
-    "language": "JavaScript",
     "stargazers_count": 0,
     "forks_count": 0
   },
@@ -143,8 +143,17 @@
   "tag_name": "harper-0.24.1",
   "html_url": "https://github.com/coccinella-labs/harper/releases/tag/harper-0.24.1"
 }, "open_prs": {
-  "total_count": 159,
+  "total_count": 160,
   "items": [
+    {
+      "repo": "harper",
+      "number": 977,
+      "title": "[deps] bump the cargo-minor-patch group across 1 directory with 11 updates",
+      "html_url": "https://github.com/coccinella-labs/harper/pull/977",
+      "updated_at": "2026-12-04T05:56:09Z",
+      "user": "dependabot[bot]",
+      "comments": 0
+    },
     {
       "repo": "vesper",
       "number": 198,
@@ -173,6 +182,15 @@
       "comments": 0
     },
     {
+      "repo": "craft",
+      "number": 3,
+      "title": "build(deps): bump clap from 4.6.6 to 4.6.10",
+      "html_url": "https://github.com/coccinella-labs/craft/pull/3",
+      "updated_at": "2026-12-03T10:14:19Z",
+      "user": "dependabot[bot]",
+      "comments": 0
+    },
+    {
       "repo": "agentware",
       "number": 282,
       "title": "Daily maintenance report 2026-11-11",
@@ -180,15 +198,6 @@
       "updated_at": "2026-12-03T06:41:13Z",
       "user": "github-actions[bot]",
       "comments": 1
-    },
-    {
-      "repo": "harper",
-      "number": 977,
-      "title": "[deps] bump the cargo-minor-patch group across 1 directory with 11 updates",
-      "html_url": "https://github.com/coccinella-labs/harper/pull/977",
-      "updated_at": "2026-12-03T05:56:26Z",
-      "user": "dependabot[bot]",
-      "comments": 0
     },
     {
       "repo": "gh-tag",
@@ -225,15 +234,6 @@
       "updated_at": "2026-11-30T21:59:37Z",
       "user": "github-actions[bot]",
       "comments": 0
-    },
-    {
-      "repo": "vesper",
-      "number": 188,
-      "title": "ci(deps): bump the github-actions group across 1 directory with 3 updates",
-      "html_url": "https://github.com/coccinella-labs/vesper/pull/188",
-      "updated_at": "2026-11-30T10:05:17Z",
-      "user": "dependabot[bot]",
-      "comments": 1
     }
   ]
 }, "open_issues": {
@@ -241,93 +241,93 @@
   "items": [
     {
       "repo": "harper",
-      "number": 943,
-      "title": "[chore] Enable merge queue and consolidate workflow docs",
-      "html_url": "https://github.com/coccinella-labs/harper/issues/943",
-      "updated_at": "2026-11-29T05:02:44Z",
+      "number": 960,
+      "title": "[audit] Trace Harper's agent runtime and coding execution loop",
+      "html_url": "https://github.com/coccinella-labs/harper/issues/960",
+      "updated_at": "2026-12-03T23:15:37Z",
       "user": "bniladridas",
-      "comments": 5
+      "comments": 2
     },
     {
       "repo": "harper",
-      "number": 947,
-      "title": "[follow-up] re-enable security audit action (CVSS 4.0 issue resolved upstream)",
-      "html_url": "https://github.com/coccinella-labs/harper/issues/947",
-      "updated_at": "2026-11-28T05:53:08Z",
-      "user": "coccinella-admin",
+      "number": 967,
+      "title": "[feature] Add a deterministic reliability profile for smaller models",
+      "html_url": "https://github.com/coccinella-labs/harper/issues/967",
+      "updated_at": "2026-12-03T23:15:35Z",
+      "user": "bniladridas",
       "comments": 1
     },
     {
       "repo": "harper",
-      "number": 917,
-      "title": "[packaging] both Homebrew formula surfaces are behind; the served one is pinned to 0.20.1",
-      "html_url": "https://github.com/coccinella-labs/harper/issues/917",
-      "updated_at": "2026-11-27T06:13:43Z",
+      "number": 958,
+      "title": "[audit] Verify agent runtime, tools, approvals, coding workflow, and orchestration",
+      "html_url": "https://github.com/coccinella-labs/harper/issues/958",
+      "updated_at": "2026-12-03T23:15:34Z",
       "user": "bniladridas",
       "comments": 3
     },
     {
       "repo": "harper",
-      "number": 345,
-      "title": "Tracked roadmap",
-      "html_url": "https://github.com/coccinella-labs/harper/issues/345",
-      "updated_at": "2026-11-27T06:13:41Z",
-      "user": "bniladridas",
-      "comments": 5
-    },
-    {
-      "repo": "harper",
-      "number": 907,
-      "title": "read_file resolves relative paths against the process working directory",
-      "html_url": "https://github.com/coccinella-labs/harper/issues/907",
-      "updated_at": "2026-11-27T06:13:39Z",
-      "user": "bniladridas",
-      "comments": 5
-    },
-    {
-      "repo": "harper",
-      "number": 936,
-      "title": "[P1] add runtime regression test for sandbox-exec command execution on macOS",
-      "html_url": "https://github.com/coccinella-labs/harper/issues/936",
-      "updated_at": "2026-11-27T06:13:38Z",
+      "number": 965,
+      "title": "[audit] Review Harper security boundaries and agent execution reliability",
+      "html_url": "https://github.com/coccinella-labs/harper/issues/965",
+      "updated_at": "2026-12-03T23:15:32Z",
       "user": "bniladridas",
       "comments": 1
     },
     {
       "repo": "harper",
-      "number": 939,
-      "title": "trim repeated descriptions and implementation history from the roadmap",
-      "html_url": "https://github.com/coccinella-labs/harper/issues/939",
-      "updated_at": "2026-11-27T06:13:36Z",
+      "number": 964,
+      "title": "[audit] Assess durable jobs, planning, orchestration, and model budgets",
+      "html_url": "https://github.com/coccinella-labs/harper/issues/964",
+      "updated_at": "2026-12-03T23:15:30Z",
       "user": "bniladridas",
       "comments": 1
     },
     {
       "repo": "harper",
-      "number": 924,
-      "title": "Cancellation can be lost when a new command is queued within one poll cycle of Ctrl+C",
-      "html_url": "https://github.com/coccinella-labs/harper/issues/924",
-      "updated_at": "2026-11-26T06:23:42Z",
+      "number": 963,
+      "title": "[audit] Verify Harper's search and repository investigation capabilities",
+      "html_url": "https://github.com/coccinella-labs/harper/issues/963",
+      "updated_at": "2026-12-03T23:15:29Z",
       "user": "bniladridas",
-      "comments": 2
+      "comments": 1
     },
     {
       "repo": "harper",
-      "number": 926,
-      "title": "sandbox-exec narrow deny profiles abort on macOS 27; cause undetermined",
-      "html_url": "https://github.com/coccinella-labs/harper/issues/926",
-      "updated_at": "2026-11-25T08:24:18Z",
+      "number": 962,
+      "title": "[audit] Verify approval profiles and safe autonomy enforcement",
+      "html_url": "https://github.com/coccinella-labs/harper/issues/962",
+      "updated_at": "2026-12-03T23:15:27Z",
       "user": "bniladridas",
-      "comments": 2
+      "comments": 1
     },
     {
-      "repo": "xnubuild",
-      "number": 3,
-      "title": "Fail the build when XNU compilation fails instead of publishing a mock kernel",
-      "html_url": "https://github.com/coccinella-labs/xnubuild/issues/3",
-      "updated_at": "2026-11-15T05:06:48Z",
+      "repo": "harper",
+      "number": 961,
+      "title": "[audit] Inventory Harper tools and classify execution side effects",
+      "html_url": "https://github.com/coccinella-labs/harper/issues/961",
+      "updated_at": "2026-12-03T23:15:26Z",
       "user": "bniladridas",
-      "comments": 0
+      "comments": 1
+    },
+    {
+      "repo": "harper",
+      "number": 959,
+      "title": "Extend the VS Code integration into a safe agent-assisted coding workflow",
+      "html_url": "https://github.com/coccinella-labs/harper/issues/959",
+      "updated_at": "2026-12-03T23:15:24Z",
+      "user": "bniladridas",
+      "comments": 1
+    },
+    {
+      "repo": "harper",
+      "number": 852,
+      "title": "[feature] Expose Harper runtime tools and agent-assisted code review through MCP",
+      "html_url": "https://github.com/coccinella-labs/harper/issues/852",
+      "updated_at": "2026-12-03T23:15:22Z",
+      "user": "bniladridas",
+      "comments": 1
     }
   ]
 }}
