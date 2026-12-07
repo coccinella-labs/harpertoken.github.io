@@ -1,8 +1,29 @@
 {"repos": [
   {
+    "name": "harper",
+    "html_url": "https://github.com/coccinella-labs/harper",
+    "language": "Rust",
+    "stargazers_count": 1,
+    "forks_count": 1
+  },
+  {
     "name": ".github",
     "html_url": "https://github.com/coccinella-labs/.github",
     "language": "Python",
+    "stargazers_count": 0,
+    "forks_count": 0
+  },
+  {
+    "name": "bot",
+    "html_url": "https://github.com/coccinella-labs/bot",
+    "language": "Python",
+    "stargazers_count": 0,
+    "forks_count": 0
+  },
+  {
+    "name": "diff",
+    "html_url": "https://github.com/coccinella-labs/diff",
+    "language": "TypeScript",
     "stargazers_count": 0,
     "forks_count": 0
   },
@@ -24,27 +45,6 @@
     "name": "diff-mac",
     "html_url": "https://github.com/coccinella-labs/diff-mac",
     "language": "Swift",
-    "stargazers_count": 0,
-    "forks_count": 0
-  },
-  {
-    "name": "harper",
-    "html_url": "https://github.com/coccinella-labs/harper",
-    "language": "Rust",
-    "stargazers_count": 1,
-    "forks_count": 1
-  },
-  {
-    "name": "bot",
-    "html_url": "https://github.com/coccinella-labs/bot",
-    "language": "Python",
-    "stargazers_count": 0,
-    "forks_count": 0
-  },
-  {
-    "name": "diff",
-    "html_url": "https://github.com/coccinella-labs/diff",
-    "language": "TypeScript",
     "stargazers_count": 0,
     "forks_count": 0
   },
@@ -146,6 +146,33 @@
   "total_count": 160,
   "items": [
     {
+      "repo": "vesper",
+      "number": 187,
+      "title": "deps-dev(deps-dev): bump the development-dependencies group across 1 directory with 2 updates",
+      "html_url": "https://github.com/coccinella-labs/vesper/pull/187",
+      "updated_at": "2026-12-07T09:07:38Z",
+      "user": "dependabot[bot]",
+      "comments": 1
+    },
+    {
+      "repo": "vesper",
+      "number": 193,
+      "title": "deps(deps): bump the production-dependencies group across 1 directory with 2 updates",
+      "html_url": "https://github.com/coccinella-labs/vesper/pull/193",
+      "updated_at": "2026-12-07T09:07:32Z",
+      "user": "dependabot[bot]",
+      "comments": 0
+    },
+    {
+      "repo": "harper",
+      "number": 978,
+      "title": "deps: bump the cargo-minor-patch group across 1 directory with 12 updates",
+      "html_url": "https://github.com/coccinella-labs/harper/pull/978",
+      "updated_at": "2026-12-07T06:12:55Z",
+      "user": "dependabot[bot]",
+      "comments": 0
+    },
+    {
       "repo": "agentware",
       "number": 282,
       "title": "Daily maintenance report 2026-11-11",
@@ -162,15 +189,6 @@
       "updated_at": "2026-12-06T05:46:53Z",
       "user": "coccinella-labs-harper[bot]",
       "comments": 2
-    },
-    {
-      "repo": "harper",
-      "number": 977,
-      "title": "[deps] bump the cargo-minor-patch group across 1 directory with 11 updates",
-      "html_url": "https://github.com/coccinella-labs/harper/pull/977",
-      "updated_at": "2026-12-04T05:56:09Z",
-      "user": "dependabot[bot]",
-      "comments": 0
     },
     {
       "repo": "vesper",
@@ -216,24 +234,6 @@
       "updated_at": "2026-12-03T04:21:16Z",
       "user": "dependabot[bot]",
       "comments": 0
-    },
-    {
-      "repo": "vesper",
-      "number": 194,
-      "title": "deps-dev(deps-dev): bump webmock from 3.26.2 to 3.34.0",
-      "html_url": "https://github.com/coccinella-labs/vesper/pull/194",
-      "updated_at": "2026-12-01T20:25:26Z",
-      "user": "dependabot[bot]",
-      "comments": 1
-    },
-    {
-      "repo": "vesper",
-      "number": 195,
-      "title": "deps-dev(deps-dev): bump github-markup from 6.0.0 to 6.1.1",
-      "html_url": "https://github.com/coccinella-labs/vesper/pull/195",
-      "updated_at": "2026-12-01T20:25:24Z",
-      "user": "dependabot[bot]",
-      "comments": 1
     }
   ]
 }, "open_issues": {
