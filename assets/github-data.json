@@ -1,15 +1,15 @@
 {"repos": [
   {
-    "name": "harper",
-    "html_url": "https://github.com/coccinella-labs/harper",
-    "language": "Rust",
-    "stargazers_count": 1,
-    "forks_count": 1
+    "name": "agentware",
+    "html_url": "https://github.com/coccinella-labs/agentware",
+    "language": "C++",
+    "stargazers_count": 0,
+    "forks_count": 0
   },
   {
-    "name": "diff",
-    "html_url": "https://github.com/coccinella-labs/diff",
-    "language": "TypeScript",
+    "name": "buildanywhere",
+    "html_url": "https://github.com/coccinella-labs/buildanywhere",
+    "language": "Shell",
     "stargazers_count": 0,
     "forks_count": 0
   },
@@ -21,6 +21,20 @@
     "forks_count": 0
   },
   {
+    "name": "bot",
+    "html_url": "https://github.com/coccinella-labs/bot",
+    "language": "Python",
+    "stargazers_count": 0,
+    "forks_count": 0
+  },
+  {
+    "name": "harper",
+    "html_url": "https://github.com/coccinella-labs/harper",
+    "language": "Rust",
+    "stargazers_count": 1,
+    "forks_count": 1
+  },
+  {
     "name": "harpertoken.github.io",
     "html_url": "https://github.com/coccinella-labs/harpertoken.github.io",
     "language": "JavaScript",
@@ -28,16 +42,9 @@
     "forks_count": 0
   },
   {
-    "name": "agentware",
-    "html_url": "https://github.com/coccinella-labs/agentware",
-    "language": "C++",
-    "stargazers_count": 0,
-    "forks_count": 0
-  },
-  {
-    "name": "bot",
-    "html_url": "https://github.com/coccinella-labs/bot",
-    "language": "Python",
+    "name": "diff",
+    "html_url": "https://github.com/coccinella-labs/diff",
+    "language": "TypeScript",
     "stargazers_count": 0,
     "forks_count": 0
   },
@@ -105,13 +112,6 @@
     "forks_count": 0
   },
   {
-    "name": "buildanywhere",
-    "html_url": "https://github.com/coccinella-labs/buildanywhere",
-    "language": "Shell",
-    "stargazers_count": 0,
-    "forks_count": 0
-  },
-  {
     "name": "browser",
     "html_url": "https://github.com/coccinella-labs/browser",
     "language": "Dart",
@@ -143,8 +143,26 @@
   "tag_name": "harper-0.24.1",
   "html_url": "https://github.com/coccinella-labs/harper/releases/tag/harper-0.24.1"
 }, "open_prs": {
-  "total_count": 160,
+  "total_count": 161,
   "items": [
+    {
+      "repo": "agentware",
+      "number": 282,
+      "title": "Daily maintenance report 2026-11-11",
+      "html_url": "https://github.com/coccinella-labs/agentware/pull/282",
+      "updated_at": "2026-12-09T20:17:41Z",
+      "user": "github-actions[bot]",
+      "comments": 1
+    },
+    {
+      "repo": "buildanywhere",
+      "number": 32,
+      "title": "build(deps-dev): bump cross-spawn from 7.0.6 to 7.1.2 in the npm_and_yarn group across 1 directory",
+      "html_url": "https://github.com/coccinella-labs/buildanywhere/pull/32",
+      "updated_at": "2026-12-09T19:13:36Z",
+      "user": "dependabot[bot]",
+      "comments": 0
+    },
     {
       "repo": "harper",
       "number": 979,
@@ -153,15 +171,6 @@
       "updated_at": "2026-12-09T05:56:33Z",
       "user": "dependabot[bot]",
       "comments": 0
-    },
-    {
-      "repo": "agentware",
-      "number": 282,
-      "title": "Daily maintenance report 2026-11-11",
-      "html_url": "https://github.com/coccinella-labs/agentware/pull/282",
-      "updated_at": "2026-12-08T17:56:59Z",
-      "user": "github-actions[bot]",
-      "comments": 1
     },
     {
       "repo": "vesper",
@@ -225,19 +234,10 @@
       "updated_at": "2026-12-03T11:13:36Z",
       "user": "dependabot[bot]",
       "comments": 0
-    },
-    {
-      "repo": "craft",
-      "number": 3,
-      "title": "build(deps): bump clap from 4.6.6 to 4.6.10",
-      "html_url": "https://github.com/coccinella-labs/craft/pull/3",
-      "updated_at": "2026-12-03T10:14:19Z",
-      "user": "dependabot[bot]",
-      "comments": 0
     }
   ]
 }, "open_issues": {
-  "total_count": 133,
+  "total_count": 132,
   "items": [
     {
       "repo": "harper",
