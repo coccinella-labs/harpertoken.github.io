@@ -1,19 +1,5 @@
 {"repos": [
   {
-    "name": "agentware",
-    "html_url": "https://github.com/coccinella-labs/agentware",
-    "language": "C++",
-    "stargazers_count": 0,
-    "forks_count": 0
-  },
-  {
-    "name": ".github",
-    "html_url": "https://github.com/coccinella-labs/.github",
-    "language": "Python",
-    "stargazers_count": 0,
-    "forks_count": 0
-  },
-  {
     "name": "diff-mac",
     "html_url": "https://github.com/coccinella-labs/diff-mac",
     "language": "Swift",
@@ -42,9 +28,23 @@
     "forks_count": 0
   },
   {
+    "name": ".github",
+    "html_url": "https://github.com/coccinella-labs/.github",
+    "language": "Python",
+    "stargazers_count": 0,
+    "forks_count": 0
+  },
+  {
     "name": "harpertoken.github.io",
     "html_url": "https://github.com/coccinella-labs/harpertoken.github.io",
     "language": "JavaScript",
+    "stargazers_count": 0,
+    "forks_count": 0
+  },
+  {
+    "name": "agentware",
+    "html_url": "https://github.com/coccinella-labs/agentware",
+    "language": "C++",
     "stargazers_count": 0,
     "forks_count": 0
   },
@@ -146,6 +146,15 @@
   "total_count": 162,
   "items": [
     {
+      "repo": "harper",
+      "number": 983,
+      "title": "deps: bump the cargo-minor-patch group across 1 directory with 20 updates",
+      "html_url": "https://github.com/coccinella-labs/harper/pull/983",
+      "updated_at": "2026-12-16T05:55:03Z",
+      "user": "dependabot[bot]",
+      "comments": 0
+    },
+    {
       "repo": "agentware",
       "number": 282,
       "title": "Daily maintenance report 2026-11-11",
@@ -179,15 +188,6 @@
       "html_url": "https://github.com/coccinella-labs/l2/pull/3",
       "updated_at": "2026-12-15T05:58:22Z",
       "user": "github-actions[bot]",
-      "comments": 0
-    },
-    {
-      "repo": "harper",
-      "number": 983,
-      "title": "deps: bump the cargo-minor-patch group across 1 directory with 20 updates",
-      "html_url": "https://github.com/coccinella-labs/harper/pull/983",
-      "updated_at": "2026-12-15T05:54:24Z",
-      "user": "dependabot[bot]",
       "comments": 0
     },
     {
