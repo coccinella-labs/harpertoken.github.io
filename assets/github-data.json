@@ -1,5 +1,19 @@
 {"repos": [
   {
+    "name": "harper",
+    "html_url": "https://github.com/coccinella-labs/harper",
+    "language": "Rust",
+    "stargazers_count": 1,
+    "forks_count": 1
+  },
+  {
+    "name": "bot",
+    "html_url": "https://github.com/coccinella-labs/bot",
+    "language": "Python",
+    "stargazers_count": 0,
+    "forks_count": 0
+  },
+  {
     "name": ".github",
     "html_url": "https://github.com/coccinella-labs/.github",
     "language": "Python",
@@ -14,6 +28,13 @@
     "forks_count": 0
   },
   {
+    "name": "diff",
+    "html_url": "https://github.com/coccinella-labs/diff",
+    "language": "TypeScript",
+    "stargazers_count": 0,
+    "forks_count": 0
+  },
+  {
     "name": "agentware",
     "html_url": "https://github.com/coccinella-labs/agentware",
     "language": "C++",
@@ -24,27 +45,6 @@
     "name": "diff-mac",
     "html_url": "https://github.com/coccinella-labs/diff-mac",
     "language": "Swift",
-    "stargazers_count": 0,
-    "forks_count": 0
-  },
-  {
-    "name": "bot",
-    "html_url": "https://github.com/coccinella-labs/bot",
-    "language": "Python",
-    "stargazers_count": 0,
-    "forks_count": 0
-  },
-  {
-    "name": "harper",
-    "html_url": "https://github.com/coccinella-labs/harper",
-    "language": "Rust",
-    "stargazers_count": 1,
-    "forks_count": 1
-  },
-  {
-    "name": "diff",
-    "html_url": "https://github.com/coccinella-labs/diff",
-    "language": "TypeScript",
     "stargazers_count": 0,
     "forks_count": 0
   },
@@ -146,6 +146,15 @@
   "total_count": 162,
   "items": [
     {
+      "repo": "harper",
+      "number": 984,
+      "title": "deps: bump the cargo-minor-patch group across 1 directory with 22 updates",
+      "html_url": "https://github.com/coccinella-labs/harper/pull/984",
+      "updated_at": "2026-12-18T05:54:56Z",
+      "user": "dependabot[bot]",
+      "comments": 0
+    },
+    {
       "repo": "agentware",
       "number": 282,
       "title": "Daily maintenance report 2026-11-11",
@@ -153,15 +162,6 @@
       "updated_at": "2026-12-17T12:41:51Z",
       "user": "github-actions[bot]",
       "comments": 1
-    },
-    {
-      "repo": "harper",
-      "number": 983,
-      "title": "deps: bump the cargo-minor-patch group across 1 directory with 20 updates",
-      "html_url": "https://github.com/coccinella-labs/harper/pull/983",
-      "updated_at": "2026-12-17T05:54:31Z",
-      "user": "dependabot[bot]",
-      "comments": 0
     },
     {
       "repo": ".github",
@@ -237,97 +237,97 @@
     }
   ]
 }, "open_issues": {
-  "total_count": 124,
+  "total_count": 113,
   "items": [
     {
-      "repo": "harper",
-      "number": 960,
-      "title": "[audit] Trace Harper's agent runtime and coding execution loop",
-      "html_url": "https://github.com/coccinella-labs/harper/issues/960",
-      "updated_at": "2026-12-03T23:15:37Z",
+      "repo": "xnubuild",
+      "number": 3,
+      "title": "Fail the build when XNU compilation fails instead of publishing a mock kernel",
+      "html_url": "https://github.com/coccinella-labs/xnubuild/issues/3",
+      "updated_at": "2026-11-15T05:06:48Z",
       "user": "bniladridas",
-      "comments": 2
+      "comments": 0
     },
     {
-      "repo": "harper",
-      "number": 967,
-      "title": "[feature] Add a deterministic reliability profile for smaller models",
-      "html_url": "https://github.com/coccinella-labs/harper/issues/967",
-      "updated_at": "2026-12-03T23:15:35Z",
+      "repo": "dotenv-keep",
+      "number": 1,
+      "title": "Avoid counting environment variable mentions in comments as code references",
+      "html_url": "https://github.com/coccinella-labs/dotenv-keep/issues/1",
+      "updated_at": "2026-11-15T05:04:53Z",
       "user": "bniladridas",
-      "comments": 1
+      "comments": 0
     },
     {
-      "repo": "harper",
-      "number": 958,
-      "title": "[audit] Verify agent runtime, tools, approvals, coding workflow, and orchestration",
-      "html_url": "https://github.com/coccinella-labs/harper/issues/958",
-      "updated_at": "2026-12-03T23:15:34Z",
+      "repo": "bot",
+      "number": 4,
+      "title": "Keep report actions read-only instead of modifying every managed repository",
+      "html_url": "https://github.com/coccinella-labs/bot/issues/4",
+      "updated_at": "2026-11-15T05:04:51Z",
       "user": "bniladridas",
-      "comments": 3
+      "comments": 0
     },
     {
-      "repo": "harper",
-      "number": 965,
-      "title": "[audit] Review Harper security boundaries and agent execution reliability",
-      "html_url": "https://github.com/coccinella-labs/harper/issues/965",
-      "updated_at": "2026-12-03T23:15:32Z",
+      "repo": "hub",
+      "number": 1,
+      "title": "Prevent release automation from force-moving existing version tags",
+      "html_url": "https://github.com/coccinella-labs/hub/issues/1",
+      "updated_at": "2026-11-15T05:04:50Z",
       "user": "bniladridas",
-      "comments": 1
+      "comments": 0
     },
     {
-      "repo": "harper",
-      "number": 964,
-      "title": "[audit] Assess durable jobs, planning, orchestration, and model budgets",
-      "html_url": "https://github.com/coccinella-labs/harper/issues/964",
-      "updated_at": "2026-12-03T23:15:30Z",
+      "repo": "ml",
+      "number": 2,
+      "title": "Validate task creation requests before adding dashboard tasks",
+      "html_url": "https://github.com/coccinella-labs/ml/issues/2",
+      "updated_at": "2026-11-15T05:01:35Z",
       "user": "bniladridas",
-      "comments": 1
+      "comments": 0
     },
     {
-      "repo": "harper",
-      "number": 963,
-      "title": "[audit] Verify Harper's search and repository investigation capabilities",
-      "html_url": "https://github.com/coccinella-labs/harper/issues/963",
-      "updated_at": "2026-12-03T23:15:29Z",
+      "repo": "rl",
+      "number": 5,
+      "title": "Make the published CartPole checkpoint loadable through CMAESAgent.from_pretrained",
+      "html_url": "https://github.com/coccinella-labs/rl/issues/5",
+      "updated_at": "2026-11-15T05:01:33Z",
       "user": "bniladridas",
-      "comments": 1
+      "comments": 0
     },
     {
-      "repo": "harper",
-      "number": 962,
-      "title": "[audit] Verify approval profiles and safe autonomy enforcement",
-      "html_url": "https://github.com/coccinella-labs/harper/issues/962",
-      "updated_at": "2026-12-03T23:15:27Z",
+      "repo": "mlapi",
+      "number": 137,
+      "title": "Load runtime model and generation settings from config.yaml",
+      "html_url": "https://github.com/coccinella-labs/mlapi/issues/137",
+      "updated_at": "2026-11-15T05:01:31Z",
       "user": "bniladridas",
-      "comments": 1
+      "comments": 0
     },
     {
-      "repo": "harper",
-      "number": 961,
-      "title": "[audit] Inventory Harper tools and classify execution side effects",
-      "html_url": "https://github.com/coccinella-labs/harper/issues/961",
-      "updated_at": "2026-12-03T23:15:26Z",
+      "repo": "benchmark",
+      "number": 163,
+      "title": "Calculate word error rate using word-level edit distance",
+      "html_url": "https://github.com/coccinella-labs/benchmark/issues/163",
+      "updated_at": "2026-11-15T04:58:27Z",
       "user": "bniladridas",
-      "comments": 1
+      "comments": 0
     },
     {
-      "repo": "harper",
-      "number": 959,
-      "title": "Extend the VS Code integration into a safe agent-assisted coding workflow",
-      "html_url": "https://github.com/coccinella-labs/harper/issues/959",
-      "updated_at": "2026-12-03T23:15:24Z",
+      "repo": "bitinfer",
+      "number": 1,
+      "title": "Handle empty inputs and invalid batch sizes in adaptive inference",
+      "html_url": "https://github.com/coccinella-labs/bitinfer/issues/1",
+      "updated_at": "2026-11-15T04:58:07Z",
       "user": "bniladridas",
-      "comments": 1
+      "comments": 0
     },
     {
-      "repo": "harper",
-      "number": 852,
-      "title": "[feature] Expose Harper runtime tools and agent-assisted code review through MCP",
-      "html_url": "https://github.com/coccinella-labs/harper/issues/852",
-      "updated_at": "2026-12-03T23:15:22Z",
+      "repo": "swe-agent",
+      "number": 21,
+      "title": "Keep pull-request creation inside the documented sandbox execution boundary",
+      "html_url": "https://github.com/coccinella-labs/swe-agent/issues/21",
+      "updated_at": "2026-11-15T04:54:39Z",
       "user": "bniladridas",
-      "comments": 1
+      "comments": 0
     }
   ]
 }}
