@@ -1,12 +1,5 @@
 {"repos": [
   {
-    "name": "harper",
-    "html_url": "https://github.com/coccinella-labs/harper",
-    "language": "Rust",
-    "stargazers_count": 1,
-    "forks_count": 1
-  },
-  {
     "name": ".github",
     "html_url": "https://github.com/coccinella-labs/.github",
     "language": "Python",
@@ -14,9 +7,9 @@
     "forks_count": 0
   },
   {
-    "name": "bot",
-    "html_url": "https://github.com/coccinella-labs/bot",
-    "language": "Python",
+    "name": "diff-mac",
+    "html_url": "https://github.com/coccinella-labs/diff-mac",
+    "language": "Swift",
     "stargazers_count": 0,
     "forks_count": 0
   },
@@ -24,6 +17,20 @@
     "name": "harpertoken.github.io",
     "html_url": "https://github.com/coccinella-labs/harpertoken.github.io",
     "language": "JavaScript",
+    "stargazers_count": 0,
+    "forks_count": 0
+  },
+  {
+    "name": "harper",
+    "html_url": "https://github.com/coccinella-labs/harper",
+    "language": "Rust",
+    "stargazers_count": 1,
+    "forks_count": 1
+  },
+  {
+    "name": "bot",
+    "html_url": "https://github.com/coccinella-labs/bot",
+    "language": "Python",
     "stargazers_count": 0,
     "forks_count": 0
   },
@@ -38,13 +45,6 @@
     "name": "agentware",
     "html_url": "https://github.com/coccinella-labs/agentware",
     "language": "C++",
-    "stargazers_count": 0,
-    "forks_count": 0
-  },
-  {
-    "name": "diff-mac",
-    "html_url": "https://github.com/coccinella-labs/diff-mac",
-    "language": "Swift",
     "stargazers_count": 0,
     "forks_count": 0
   },
@@ -240,6 +240,51 @@
   "total_count": 113,
   "items": [
     {
+      "repo": "ellis",
+      "number": 73,
+      "title": "Bound completion input length in the shared request schema",
+      "html_url": "https://github.com/coccinella-labs/ellis/issues/73",
+      "updated_at": "2026-12-20T08:59:46Z",
+      "user": "bniladridas",
+      "comments": 1
+    },
+    {
+      "repo": "ellis",
+      "number": 74,
+      "title": "Rate-limit the serverless provider status endpoint",
+      "html_url": "https://github.com/coccinella-labs/ellis/issues/74",
+      "updated_at": "2026-12-20T08:59:44Z",
+      "user": "bniladridas",
+      "comments": 1
+    },
+    {
+      "repo": "ellis",
+      "number": 75,
+      "title": "Require a distributed rate limiter for production serverless completion",
+      "html_url": "https://github.com/coccinella-labs/ellis/issues/75",
+      "updated_at": "2026-12-20T08:59:43Z",
+      "user": "bniladridas",
+      "comments": 1
+    },
+    {
+      "repo": "ellis",
+      "number": 76,
+      "title": "Return generic internal errors from the Express error handler",
+      "html_url": "https://github.com/coccinella-labs/ellis/issues/76",
+      "updated_at": "2026-12-20T08:59:41Z",
+      "user": "bniladridas",
+      "comments": 1
+    },
+    {
+      "repo": "ellis",
+      "number": 77,
+      "title": "Bound provider status checks with a total deadline",
+      "html_url": "https://github.com/coccinella-labs/ellis/issues/77",
+      "updated_at": "2026-12-20T08:59:40Z",
+      "user": "bniladridas",
+      "comments": 1
+    },
+    {
       "repo": "xnubuild",
       "number": 3,
       "title": "Fail the build when XNU compilation fails instead of publishing a mock kernel",
@@ -281,51 +326,6 @@
       "title": "Validate task creation requests before adding dashboard tasks",
       "html_url": "https://github.com/coccinella-labs/ml/issues/2",
       "updated_at": "2026-11-15T05:01:35Z",
-      "user": "bniladridas",
-      "comments": 0
-    },
-    {
-      "repo": "rl",
-      "number": 5,
-      "title": "Make the published CartPole checkpoint loadable through CMAESAgent.from_pretrained",
-      "html_url": "https://github.com/coccinella-labs/rl/issues/5",
-      "updated_at": "2026-11-15T05:01:33Z",
-      "user": "bniladridas",
-      "comments": 0
-    },
-    {
-      "repo": "mlapi",
-      "number": 137,
-      "title": "Load runtime model and generation settings from config.yaml",
-      "html_url": "https://github.com/coccinella-labs/mlapi/issues/137",
-      "updated_at": "2026-11-15T05:01:31Z",
-      "user": "bniladridas",
-      "comments": 0
-    },
-    {
-      "repo": "benchmark",
-      "number": 163,
-      "title": "Calculate word error rate using word-level edit distance",
-      "html_url": "https://github.com/coccinella-labs/benchmark/issues/163",
-      "updated_at": "2026-11-15T04:58:27Z",
-      "user": "bniladridas",
-      "comments": 0
-    },
-    {
-      "repo": "bitinfer",
-      "number": 1,
-      "title": "Handle empty inputs and invalid batch sizes in adaptive inference",
-      "html_url": "https://github.com/coccinella-labs/bitinfer/issues/1",
-      "updated_at": "2026-11-15T04:58:07Z",
-      "user": "bniladridas",
-      "comments": 0
-    },
-    {
-      "repo": "swe-agent",
-      "number": 21,
-      "title": "Keep pull-request creation inside the documented sandbox execution boundary",
-      "html_url": "https://github.com/coccinella-labs/swe-agent/issues/21",
-      "updated_at": "2026-11-15T04:54:39Z",
       "user": "bniladridas",
       "comments": 0
     }
