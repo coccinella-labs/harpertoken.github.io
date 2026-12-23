@@ -7,9 +7,9 @@
     "forks_count": 0
   },
   {
-    "name": "agentware",
-    "html_url": "https://github.com/coccinella-labs/agentware",
-    "language": "C++",
+    "name": "diff",
+    "html_url": "https://github.com/coccinella-labs/diff",
+    "language": "TypeScript",
     "stargazers_count": 0,
     "forks_count": 0
   },
@@ -17,6 +17,13 @@
     "name": "harpertoken.github.io",
     "html_url": "https://github.com/coccinella-labs/harpertoken.github.io",
     "language": "JavaScript",
+    "stargazers_count": 0,
+    "forks_count": 0
+  },
+  {
+    "name": "agentware",
+    "html_url": "https://github.com/coccinella-labs/agentware",
+    "language": "C++",
     "stargazers_count": 0,
     "forks_count": 0
   },
@@ -33,13 +40,6 @@
     "language": "Rust",
     "stargazers_count": 1,
     "forks_count": 1
-  },
-  {
-    "name": "diff",
-    "html_url": "https://github.com/coccinella-labs/diff",
-    "language": "TypeScript",
-    "stargazers_count": 0,
-    "forks_count": 0
   },
   {
     "name": "diff-mac",
@@ -146,6 +146,15 @@
   "total_count": 162,
   "items": [
     {
+      "repo": ".github",
+      "number": 68,
+      "title": "Bump ruff from 0.16.9 to 0.17.8",
+      "html_url": "https://github.com/coccinella-labs/.github/pull/68",
+      "updated_at": "2026-12-23T00:32:49Z",
+      "user": "dependabot[bot]",
+      "comments": 0
+    },
+    {
       "repo": "agentware",
       "number": 282,
       "title": "Daily maintenance report 2026-11-11",
@@ -205,15 +214,6 @@
       "title": "build(deps-dev): bump prettier from 3.9.10 to 3.10.3",
       "html_url": "https://github.com/coccinella-labs/buildanywhere/pull/34",
       "updated_at": "2026-12-19T01:42:25Z",
-      "user": "dependabot[bot]",
-      "comments": 0
-    },
-    {
-      "repo": ".github",
-      "number": 67,
-      "title": "Bump ruff from 0.16.9 to 0.17.7",
-      "html_url": "https://github.com/coccinella-labs/.github/pull/67",
-      "updated_at": "2026-12-16T00:32:49Z",
       "user": "dependabot[bot]",
       "comments": 0
     },
