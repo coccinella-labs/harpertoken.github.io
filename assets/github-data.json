@@ -7,9 +7,16 @@
     "forks_count": 0
   },
   {
-    "name": "diff",
-    "html_url": "https://github.com/coccinella-labs/diff",
-    "language": "TypeScript",
+    "name": "harper",
+    "html_url": "https://github.com/coccinella-labs/harper",
+    "language": "Rust",
+    "stargazers_count": 1,
+    "forks_count": 1
+  },
+  {
+    "name": "bot",
+    "html_url": "https://github.com/coccinella-labs/bot",
+    "language": "Python",
     "stargazers_count": 0,
     "forks_count": 0
   },
@@ -17,6 +24,13 @@
     "name": "harpertoken.github.io",
     "html_url": "https://github.com/coccinella-labs/harpertoken.github.io",
     "language": "JavaScript",
+    "stargazers_count": 0,
+    "forks_count": 0
+  },
+  {
+    "name": "diff",
+    "html_url": "https://github.com/coccinella-labs/diff",
+    "language": "TypeScript",
     "stargazers_count": 0,
     "forks_count": 0
   },
@@ -33,20 +47,6 @@
     "language": "Swift",
     "stargazers_count": 0,
     "forks_count": 0
-  },
-  {
-    "name": "bot",
-    "html_url": "https://github.com/coccinella-labs/bot",
-    "language": "Python",
-    "stargazers_count": 0,
-    "forks_count": 0
-  },
-  {
-    "name": "harper",
-    "html_url": "https://github.com/coccinella-labs/harper",
-    "language": "Rust",
-    "stargazers_count": 1,
-    "forks_count": 1
   },
   {
     "name": "vesper",
@@ -146,6 +146,15 @@
   "total_count": 163,
   "items": [
     {
+      "repo": "harper",
+      "number": 987,
+      "title": "deps: bump the cargo-minor-patch group across 1 directory with 26 updates",
+      "html_url": "https://github.com/coccinella-labs/harper/pull/987",
+      "updated_at": "2027-01-01T06:10:32Z",
+      "user": "dependabot[bot]",
+      "comments": 0
+    },
+    {
       "repo": "agentware",
       "number": 282,
       "title": "Daily maintenance report 2026-11-11",
@@ -153,15 +162,6 @@
       "updated_at": "2026-12-31T14:08:08Z",
       "user": "github-actions[bot]",
       "comments": 1
-    },
-    {
-      "repo": "harper",
-      "number": 986,
-      "title": "deps: bump the cargo-minor-patch group across 1 directory with 25 updates",
-      "html_url": "https://github.com/coccinella-labs/harper/pull/986",
-      "updated_at": "2026-12-31T05:54:38Z",
-      "user": "dependabot[bot]",
-      "comments": 0
     },
     {
       "repo": "vesper",
